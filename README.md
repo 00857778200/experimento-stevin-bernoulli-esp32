@@ -4,8 +4,8 @@ Este repositório reúne dois sketches Arduino para ESP32, destinados a um exper
 
 ## Conteúdo
 
-- [`stevin/stevin.ino`](stevin/stevin.ino): compara a pressão hidrostática teórica pela lei de Stevin com a pressão medida e estima a cota equivalente, exibindo também o erro relativo.
-- [`bernoulli/bernoulli.ino`](bernoulli/bernoulli.ino): calcula a diferença de pressão, a carga hidráulica equivalente e a velocidade teórica de saída pela relação de Torricelli.
+- [`stevin.ino`](stevin.ino): compara a pressão hidrostática teórica pela lei de Stevin com a pressão medida e estima a cota equivalente, exibindo também o erro relativo.
+- [`bernoulli.ino`](bernoulli.ino): calcula a diferença de pressão, a carga hidráulica equivalente e a velocidade teórica de saída pela relação de Torricelli.
 
 ## Hardware e ambiente
 
